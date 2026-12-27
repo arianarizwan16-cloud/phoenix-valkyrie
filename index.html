@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phoenix Valkyrie Robotics | VEX V5 Team 36422A</title>
+<meta name="description" content="Phoenix Valkyrie is a student VEX V5 robotics team, 36422A, in Maryland.">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0A0C}
+a{color:#FF8A3D}a:hover{color:#FFB37A}
+</style>
+<style>
+.tab{font-family:Inter,sans-serif;font-size:15px;font-weight:600;padding:12px 20px;min-height:44px;border-radius:999px;border:1.5px solid #4A3A34;background:transparent;color:#D6CFCB;cursor:pointer}
+.tab[aria-selected="true"]{border-color:#FF8A3D;background:#FF8A3D;color:#0B0A0C}
+html{scroll-behavior:smooth}
+.panel[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #E8ECF5; background: #0B0A0C; min-height: 100vh">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<img src="images/logo-icon.jpg" alt="" style="width: 44px; height: 44px; border-radius: 10px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.5px">PHOENIX VALKYRIE</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="#about" style="color: #D6CFCB; text-decoration: none; padding: 12px 14px; font-weight: 500">About</a>
+<a href="#members" style="color: #D6CFCB; text-decoration: none; padding: 12px 14px; font-weight: 500">Members</a>
+<a href="#outreach" style="color: #D6CFCB; text-decoration: none; padding: 12px 14px; font-weight: 500">Outreach</a>
+<a href="#how" style="color: #D6CFCB; text-decoration: none; padding: 12px 14px; font-weight: 500">How Robots Work</a>
+<a href="#contact" style="color: #0B0A0C; background: #FF8A3D; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-weight: 600">Contact Us</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; color: #FF8A3D; font-weight: 600; letter-spacing: 2px; font-size: 14px">VEX V5 TEAM 36422A</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 64px; line-height: 1.05; color: #FFFFFF">Rise. Build.<br>Compete.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #D6CFCB; max-width: 560px">Phoenix Valkyrie is a student robotics club where we design, build and program competition robots — and learn engineering, teamwork and problem-solving along the way.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" style="background: #FF8A3D; color: #0B0A0C; text-decoration: none; padding: 14px 24px; border-radius: 8px; font-weight: 600">Sponsor Us</a>
+<a href="#about" style="border: 1.5px solid #4A3A34; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 8px; font-weight: 600">Learn more</a>
+</div>
+</div>
+<img src="images/logo.jpg" alt="Phoenix Valkyrie Robotics logo: a mechanical phoenix with gear-filled wings" style="flex: 1 1 380px; min-width: 0; max-width: 460px; aspect-ratio: 1 / 1; border-radius: 16px; object-fit: cover; box-shadow: 0 0 80px rgba(255, 90, 30, 0.25)">
+</section>
+
+<section id="about" style="background: #141215; padding: 88px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p style="margin: 0; color: #FF8A3D; font-weight: 600; letter-spacing: 2px; font-size: 14px">ABOUT THE CLUB</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: #FFFFFF">What we do</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D6CFCB">We compete in the VEX V5 Robotics Competition as team 36422A — now in our Override season (2026–27) after Push Back (2025–26). The club began in 2024–25 as Timonium Innovators, team 21093A, competing in High Stakes.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div role="tablist" aria-label="Seasons" style="display: flex; flex-wrap: wrap; gap: 10px">
+<button role="tab" class="tab" data-i="0" aria-selected="true">2026–27 · Override</button>
+<button role="tab" class="tab" data-i="1" aria-selected="false">2025–26 · Push Back</button>
+<button role="tab" class="tab" data-i="2" aria-selected="false">2024–25 · High Stakes</button>
+</div>
+<div role="tabpanel" class="panel" data-i="0" style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">PHOENIX VALKYRIE · 36422A</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; color: #FFFFFF">Override <span style="color: #9A918C; font-weight: 500">2026–27</span></h3>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">OUR ROBOT</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D6CFCB">A cascade robot: a 4-motor drivetrain geared 36:60 for 360 rpm on 3.25-inch omni-wheels, a 2-motor cascade lift, a 1-motor ratcheting claw, and a toggle arm. It scores about twice as fast as our first claw bot.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HIGHLIGHTS</p>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Tournament Champions</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">AOE Robotics V5RC Challenge, Nov 14, 2026 — with alliance partner 20850D AeroDynamics, 4–0 in eliminations.</p>
+</div>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Toggle strategy</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">Flipping the Toggles to our color turned the other alliance’s yellow Pins into our points in the final, 95–38.</p>
+</div>
+</div>
+
+</div>
+</div>
+<div role="tabpanel" class="panel" data-i="1" hidden style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">PHOENIX VALKYRIE · 36422A</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; color: #FFFFFF">Push Back <span style="color: #9A918C; font-weight: 500">2025–26</span></h3>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">OUR ROBOT</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D6CFCB">A 6-motor drivetrain for pushing power and fast acceleration, with a sprocket-driven intake and a pneumatic match loader.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HIGHLIGHTS</p>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Tournament Champions &amp; Skills Champions</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">Skirmish in the Stacks @ Enoch Pratt Library, Jan 10, 2026 — qualified for the Maryland State Championship.</p>
+</div>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Best skills score: 112</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">AOE Robotics Summit, Feb 21, 2026 — 5–1 in qualifications, 5th seed, quarterfinals.</p>
+</div>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">First event of the season</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">Hereford Zone Robotics, Oct 25, 2025 — 6th of 28 in skills, Round of 16.</p>
+</div>
+</div>
+
+</div>
+</div>
+<div role="tabpanel" class="panel" data-i="2" hidden style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">TIMONIUM INNOVATORS · 21093A</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; color: #FFFFFF">High Stakes <span style="color: #9A918C; font-weight: 500">2024–25</span></h3>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">OUR ROBOT</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D6CFCB">A 4-motor drivetrain, a pneumatic clamp for mobile goals, and a flex-wheel intake feeding a sprocket-and-chain conveyor for rings. In January 2025 we upgraded the intake to a hook design.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HIGHLIGHTS</p>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Our first VEX V5 season</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">A team of two 8th graders: Ariana (driving, building, coding) and Emmalee (notebook, repairs, strategy).</p>
+</div>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">Three tournaments</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">Dulaney HS Robotics High Stakes V5RC Tournament (Oct 2024), Hereford Zone Robotics High Stakes Stampede (Nov 2024), and the Western MD Valley Mall Qualifier (2025), where we reached the quarterfinals.</p>
+</div>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 3px"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; font-weight: 600; color: #FFFFFF">State Championship</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #D6CFCB">We made it to the Maryland State Championship in our very first V5 season.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="members" style="padding: 88px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; color: #FF8A3D; font-weight: 600; letter-spacing: 2px; font-size: 14px">THE TEAM</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: #FFFFFF">Meet our members</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #FFFFFF">Team photos</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px">
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/team-champions-2026.jpg" alt="Phoenix Valkyrie with our Tournament Champion trophy, AOE Robotics V5RC Challenge, 11/14/2026" style="width: 100%; height: auto; object-fit: contain; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2026–27 · OVERRIDE</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Phoenix Valkyrie with our Tournament Champion trophy, AOE Robotics V5RC Challenge, 11/14/2026</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/alliance-2026.jpg" alt="Tournament Champions: Phoenix Valkyrie (purple) and 20850D AeroDynamics (light blue)" style="width: 100%; height: auto; object-fit: contain; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2026–27 · OVERRIDE</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Tournament Champions: Phoenix Valkyrie (purple) and 20850D AeroDynamics (light blue)</span>
+</figcaption>
+</figure>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/pushback-trophy.jpg" alt="Celebrating a Tournament Champion trophy" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2025–26 · PUSH BACK</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Celebrating a Tournament Champion trophy</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/pushback-pits.jpg" alt="Working on our robot in the pits" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2025–26 · PUSH BACK</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Working on our robot in the pits</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/pushback-match.jpg" alt="A Round of 16 match" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2025–26 · PUSH BACK</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">A Round of 16 match</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/pushback-robot.jpg" alt="Getting the robot ready" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2025–26 · PUSH BACK</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Getting the robot ready</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/highstakes-qual14.jpg" alt="Qualification match 14 at the Hereford Zone Robotics High Stakes Stampede" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2024–25 · HIGH STAKES</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Qualification match 14 at the Hereford Zone Robotics High Stakes Stampede</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; background: #1C181B; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/highstakes-quarterfinal.jpg" alt="Quarterfinal at the Western MD V5RC “High Stakes” Valley Mall Qualifier 2025" style="width: 100%; height: 220px; object-fit: cover; display: block">
+<figcaption style="padding: 16px 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #FF8A3D">2024–25 · HIGH STAKES</span>
+<span style="font-size: 15px; line-height: 1.5; color: #D6CFCB">Quarterfinal at the Western MD V5RC “High Stakes” Valley Mall Qualifier 2025</span>
+</figcaption>
+</figure>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 24px">
+
+<article style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #FFFFFF">Ariana</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FF8A3D">Build · Drive · Code · CAD</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">10th grade</span>
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">Dulaney High</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">ABOUT ME</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">I have VEX IQ experience and I am continuing in VEX V5. I enjoy robotics, physics, astronomy, riding my bike, and spending time with friends.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HOBBIES</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">Arduino, CAD, coding, physics, astronomy, biking, time with friends</p>
+</div>
+</div>
+</article>
+
+<article style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #FFFFFF">Sophia</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FF8A3D">Build · Code · CAD · Notebook</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">11th grade</span>
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">Towson High</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">ABOUT ME</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">I competed in VEX IQ before moving to VEX V5. I help with notebook documentation and getting ready for judge interviews.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HOBBIES</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">Math, coding</p>
+</div>
+</div>
+</article>
+
+<article style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #FFFFFF">Elena</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FF8A3D">Build · Strategy · Fundraising</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">10th grade</span>
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">Dulaney High</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">ABOUT ME</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">I joined VEX V5 to get new experiences, learn new skills, and work with my friends. I enjoy being creative and listening to music.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HOBBIES</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">Being creative, listening to music</p>
+</div>
+</div>
+</article>
+
+<article style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #FFFFFF">Helia</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FF8A3D">Mechanical Design · Strategy · Outreach</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">8th grade</span>
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">Bryn Mawr School</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">ABOUT ME</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">This is my first year in VEX V5 metal robotics, after VEX IQ. I am learning coding and mechanical engineering. Outside robotics, I love sports and playing the viola.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HOBBIES</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">Sports, playing the viola</p>
+</div>
+</div>
+</article>
+
+<article style="background: #1C181B; border-radius: 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #FFFFFF">Emmalee</h3>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FF8A3D">Former member (2024–26) · Testing, Repairs, Outreach &amp; Fundraising</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">10th grade</span>
+<span style="background: #2A2224; color: #D6CFCB; font-size: 13px; padding: 6px 12px; border-radius: 999px">Towson High</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">ABOUT ME</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">My friend Ariana invited me onto the team during High Stakes, and we made it to the State Championship. My favorite activity on the team is repairs because I have always liked fixing things. I am the loading lead, scheduler, and testing/repairs lead.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #9A918C">HOBBIES</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #D6CFCB">Fixing things — repairs are her favorite part of the team</p>
+</div>
+</div>
+</article>
+
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #FFFFFF">Team roles</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Build</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Builds and maintains the robot: drivetrain, cascade lift, claw and toggle arm.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Ariana, Sophia, Elena</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Code</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Programs the autonomous routines and driver controls.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Sophia, Ariana</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4z"></path><path d="M7 12v2M6 13h2M16 13h.01M18 13h.01"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Drive</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Drives the robot in matches and practices skills runs.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Ariana</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"></path><path d="M12 22V12M21 7l-9 5-9-5"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">CAD Design</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Designs robot parts and mechanisms in 3D before we build them.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Ariana, Sophia</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"></path><path d="M8 8h7M8 12h7M8 16h4"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Notebook</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Documents every meeting, design and test in our engineering notebook.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Sophia</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3 20a6 6 0 0 1 12 0"></path><path d="M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Outreach</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Shares robotics with the community through demos and events.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Helia, Emmalee</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Fundraising</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Plans fundraisers and works with sponsors to support the team.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Elena, Emmalee</p>
+</div>
+<div style="background: #1C181B; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFFFFF">Strategy</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D6CFCB">Studies the game, scouts other teams and plans match strategy.</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #FF8A3D">Elena, Helia</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="outreach" style="background: #141215; padding: 88px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p style="margin: 0; color: #FF8A3D; font-weight: 600; letter-spacing: 2px; font-size: 14px">OUTREACH</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: #FFFFFF">Our outreach</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D6CFCB">We share robotics and STEM with our community, and raise support for our team along the way.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="border: 1.5px solid #3A2E2A; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: #FF8A3D">SUMMER 2026 · OVERRIDE</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Override Demo at Trinity Baltimore</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">We demoed our Override robot and a community edition of our engineering notebook at Trinity Baltimore, showing students how a robot goes from first sketch to competition.</p>
+</div>
+<div style="border: 1.5px solid #3A2E2A; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: #FF8A3D">AUG 16, 2025 · PUSH BACK</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Community Bake Sale</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">We baked cookies, snickerdoodles, cake, pudding and banana bread, made fresh lemonade, and set up a free bubble station for kids. We talked with families about VEX robotics and raised over $60 for team shirts and registration fees.</p>
+</div>
+<div style="border: 1.5px solid #3A2E2A; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: #FF8A3D">COMING UP</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">More outreach coming soon</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">We&#39;re planning our next community event. Check back soon for details!</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding: 88px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; color: #FF8A3D; font-weight: 600; letter-spacing: 2px; font-size: 14px">INSIDE A VEX V5 ROBOT</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: #FFFFFF">How a basic robot works</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D6CFCB">Every VEX V5 robot follows the same path: a command goes in, the Brain decides, and motors turn that decision into motion.</p>
+</div>
+<div role="img" aria-label="Controller, to radio, to Brain and code, to motors, to gears and sprockets, to wheels and mechanisms" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #141215; border-radius: 16px; padding: 24px">
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Controller</div>
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 10 h22 M18 4 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Radio</div>
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 10 h22 M18 4 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Brain + Code</div>
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 10 h22 M18 4 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Motors</div>
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 10 h22 M18 4 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Gears &amp; Sprockets</div>
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 10 h22 M18 4 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="background: #1C181B; border: 1.5px solid #4A3A34; border-radius: 12px; padding: 14px 18px; font-weight: 600; color: #FFFFFF; text-align: center">Wheels &amp; Mechanisms</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="20" y="14" width="80" height="68" rx="8" stroke="#D6CFCB" stroke-width="2.5"></rect><rect x="30" y="24" width="60" height="36" rx="3" stroke="#FF8A3D" stroke-width="2.5"></rect><path d="M36 50 L46 40 L54 46 L66 32 L84 44" stroke="#FF8A3D" stroke-width="2"></path><g fill="#9A918C"><circle cx="32" cy="72" r="2.5"></circle><circle cx="42" cy="72" r="2.5"></circle><circle cx="52" cy="72" r="2.5"></circle><circle cx="62" cy="72" r="2.5"></circle><circle cx="72" cy="72" r="2.5"></circle><circle cx="82" cy="72" r="2.5"></circle></g></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">The Brain</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">The robot&#39;s computer. It runs the team&#39;s code, has a touchscreen, and connects to every motor and sensor.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">V5 Brain: 21 Smart Ports for motors and sensors, plus 8 three-wire ports.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="30" y="18" width="60" height="60" rx="8" stroke="#D6CFCB" stroke-width="2.5"></rect><circle cx="60" cy="48" r="16" stroke="#FF8A3D" stroke-width="2.5"></circle><rect x="55" y="43" width="10" height="10" fill="#FF8A3D" stroke="none"></rect><path d="M60 14 v-6 M60 88 v-6" stroke="#9A918C" stroke-width="2"></path><path d="M84 30 a26 26 0 0 1 0 36" stroke="#FF8A3D" stroke-width="2"></path><path d="M80 64 l4 2 l2 -4" stroke="#FF8A3D" stroke-width="2"></path></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Smart Motors</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Motors turn electricity into spinning motion. Each V5 Smart Motor also reports its speed, position and temperature back to the Brain.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">Swap the gear cartridge for speed vs. strength: red 100 rpm, green 200 rpm, blue 600 rpm.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="40" cy="50" r="18" stroke="#D6CFCB" stroke-width="7" stroke-dasharray="4.7 4.7"></circle><circle cx="40" cy="50" r="13" stroke="#D6CFCB" stroke-width="2"></circle><circle cx="40" cy="50" r="3" fill="#D6CFCB" stroke="none"></circle><circle cx="81" cy="50" r="25" stroke="#FF8A3D" stroke-width="7" stroke-dasharray="4.9 4.9"></circle><circle cx="81" cy="50" r="20" stroke="#FF8A3D" stroke-width="2"></circle><circle cx="81" cy="50" r="3" fill="#FF8A3D" stroke="none"></circle></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Gears</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Gears pass motion between shafts. A small gear driving a big gear trades speed for more torque (pushing power); big driving small does the opposite.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">Our drivetrain: a 36-tooth gear driving a 60-tooth gear turns 600 rpm into 360 rpm.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="26" width="92" height="44" rx="22" stroke="#9A918C" stroke-width="3" stroke-dasharray="3 3"></rect><circle cx="36" cy="48" r="15" stroke="#D6CFCB" stroke-width="2.5"></circle><circle cx="36" cy="48" r="3" fill="#D6CFCB" stroke="none"></circle><circle cx="84" cy="48" r="15" stroke="#FF8A3D" stroke-width="2.5"></circle><circle cx="84" cy="48" r="3" fill="#FF8A3D" stroke="none"></circle></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Sprockets &amp; Chain</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Like a bike, sprockets connected by chain move power over longer distances, such as from a motor down low to an arm or intake up high.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">Tooth counts work just like gears: driven ÷ driving = the ratio.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="48" r="34" stroke="#D6CFCB" stroke-width="2.5"></circle><circle cx="60" cy="48" r="8" stroke="#FF8A3D" stroke-width="2.5"></circle><g stroke="#FF8A3D" stroke-width="5"><path d="M60 16 h0.1"></path><path d="M60 80 h0.1"></path><path d="M28 48 h0.1"></path><path d="M92 48 h0.1"></path><path d="M37.4 25.4 h0.1"></path><path d="M82.6 25.4 h0.1"></path><path d="M37.4 70.6 h0.1"></path><path d="M82.6 70.6 h0.1"></path></g><path d="M60 40 v-14 M60 56 v14 M52 48 h-14 M68 48 h14" stroke="#9A918C" stroke-width="2"></path></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Wheels</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Wheels put the power on the field. Omni-wheels have small rollers around the edge so the robot can turn and slide smoothly.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">We use 3.25-inch omni-wheels on our drivetrain.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="30" width="30" height="40" rx="12" stroke="#D6CFCB" stroke-width="2.5"></rect><path d="M40 50 h14" stroke="#9A918C" stroke-width="2.5"></path><rect x="54" y="38" width="36" height="24" rx="4" stroke="#FF8A3D" stroke-width="2.5"></rect><rect x="72" y="41" width="6" height="18" fill="#FF8A3D" stroke="none"></rect><path d="M78 50 h30" stroke="#FF8A3D" stroke-width="3"></path><path d="M102 44 l6 6 l-6 6" stroke="#FF8A3D" stroke-width="2.5"></path><text x="25" y="55" text-anchor="middle" font-size="11" fill="#9A918C" stroke="none" font-family="Inter, sans-serif">AIR</text></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Pneumatics</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Compressed air stored in a tank. When the Brain opens a valve (solenoid), air pushes a piston out fast — great for clamps, wings and quick motions.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">Pistons are either fully in or fully out — perfect for on/off actions.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="20" y="36" width="24" height="24" rx="4" stroke="#D6CFCB" stroke-width="2.5"></rect><circle cx="32" cy="48" r="4" fill="#FF8A3D" stroke="none"></circle><path d="M56 36 a16 16 0 0 1 0 24" stroke="#FF8A3D" stroke-width="2.5"></path><path d="M68 28 a28 28 0 0 1 0 40" stroke="#FF8A3D" stroke-width="2.5"></path><path d="M80 20 a40 40 0 0 1 0 56" stroke="#FF8A3D" stroke-width="2.5"></path></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Sensors</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">Sensors are the robot&#39;s senses. They measure turning, distance, color and rotation so the code can make smart decisions, especially in autonomous.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">Examples: inertial sensor, distance sensor, optical sensor, rotation sensor.</p>
+</div>
+<div style="background: #1C181B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; border-radius: 12px; background: #141215; display: flex; align-items: center; justify-content: center"><svg width="120" height="96" viewBox="0 0 120 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 34 h60 a14 14 0 0 1 14 14 v6 a14 14 0 0 1 -24 10 l-6 -6 h-28 l-6 6 a14 14 0 0 1 -24 -10 v-6 a14 14 0 0 1 14 -14 z" stroke="#D6CFCB" stroke-width="2.5"></path><circle cx="40" cy="48" r="6" stroke="#FF8A3D" stroke-width="2.5"></circle><circle cx="80" cy="48" r="6" stroke="#FF8A3D" stroke-width="2.5"></circle><path d="M54 22 a10 10 0 0 1 12 0 M50 16 a16 16 0 0 1 20 0" stroke="#9A918C" stroke-width="2"></path></svg></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Controller &amp; Radio</h3>
+<p style="margin: 0; line-height: 1.6; color: #D6CFCB">The driver uses the controller&#39;s joysticks and buttons. A wireless radio sends those commands to the Brain during driver control.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #FFC7A3; background: #2A1C17; border-radius: 10px; padding: 10px 14px">A match has a 15-second autonomous period, then driver control.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding: 88px 24px">
+<div style="max-width: 900px; margin: 0 auto; background: #FF8A3D; border-radius: 20px; padding: 56px 40px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: #0B0A0C">Contact or sponsor Phoenix Valkyrie</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #1A0F08; max-width: 560px">Have a question, or want to support our team? Sponsors help us cover robot parts, tournament fees and travel. We meet Sundays, 4–6 PM.</p>
+<a href="mailto:ariana.rizwan16@gmail.com?subject=Phoenix%20Valkyrie%20Robotics" style="background: #0B0A0C; color: #FFFFFF; text-decoration: none; padding: 14px 28px; border-radius: 8px; font-weight: 600">Email us</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #2A2224; padding: 32px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: #9A918C; font-size: 14px">
+<span>© 2026 Phoenix Valkyrie Robotics </span>
+<span>VEX Team 36422A</span>
+</div>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+var i=b.dataset.i;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x.dataset.i===i?'true':'false')});
+document.querySelectorAll('.panel').forEach(function(p){p.hidden=p.dataset.i!==i});});});
+</script>
+</body>
+</html>
